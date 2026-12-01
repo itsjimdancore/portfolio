@@ -11,7 +11,7 @@ const socialLinks = [
 
 // Key facts shown under the intro, sourced from the Experience and Projects sections
 const details = [
-  { label: 'Currently', value: 'Founder & Engineer', sub: 'SOLEASE', href: '#projects' },
+  { label: 'Currently', value: 'Founder & Engineer', sub: 'MERGPIVOT', href: '#projects' },
   { label: 'Previously', value: 'Software Developer Intern', sub: 'Enmowe Technologies', href: '#experience' },
   { label: 'Stack', value: 'React · Node.js', sub: 'TypeScript · PostgreSQL' },
   { label: 'Based in', value: 'Kenya', sub: 'UTC+3 · Open to remote' },
