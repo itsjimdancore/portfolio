@@ -44,7 +44,7 @@ const HomePage = () => {
             <p className="text-xl sm:text-3xl font-semibold tracking-tight text-foreground">James Daniel</p>
             <p className="font-mono text-xs sm:text-sm leading-snug text-muted-foreground">
               Full-Stack Engineer <span className="text-border">/</span>{' '}
-              <span className="whitespace-nowrap">Founder @ SOLEASE</span>
+              <span className="whitespace-nowrap">Founder @ MERGPIVOT</span>
             </p>
             <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 pt-0.5 sm:pt-1">
               <a
