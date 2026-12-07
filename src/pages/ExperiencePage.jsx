@@ -15,7 +15,7 @@ const experiences = [
     highlights: [
       'Built a correlation engine that links errors to deploys, PRs and issues, with a confidence score for each link',
       'Built syncing from GitHub, GitLab, Vercel and Netlify using webhooks plus a daily catch-up sync',
-      'Rebuilt the product three times, from an AI-assisted ticketing system to today's correlation tool',
+      'Rebuilt the product three times, from an AI-assisted ticketing system to todays correlation tool',
     ],
     tech: ['Next.Js', 'Supabase', 'Core.Js', 'Tailwind v4'],
   },
