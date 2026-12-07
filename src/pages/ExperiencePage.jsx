@@ -8,7 +8,7 @@ const experiences = [
   {
     period: 'Mar 2026 — Now',
     role: 'Founder & Full-Stack Product Engineer',
-    company: 'SOLEASE',
+    company: 'MERGPIVOT',
     current: true,
     description:
       'Took SOLEASE from idea to a working product, owning the roadmap, architecture and release cycle while building every layer of the platform.',
