@@ -11,7 +11,7 @@ const experiences = [
     company: 'MERGPIVOT',
     current: true,
     description:
-      'Took SOLEASE from idea to a working product, owning the roadmap, architecture and release cycle while building every layer of the platform.',
+      'Took MERGPIVOT from idea to a working product, owning the roadmap, architecture and release cycle while building every layer of the platform.',
     highlights: [
       'Built frontend, APIs, auth and database modules for user workflows, admin operations and reporting',
       'Integrated an AI assistant and automation features for support and operational visibility',
