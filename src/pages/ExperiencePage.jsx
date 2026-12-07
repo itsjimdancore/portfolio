@@ -11,13 +11,13 @@ const experiences = [
     company: 'MERGPIVOT',
     current: true,
     description:
-      'Took MERGPIVOT from idea to a working product, owning the roadmap, architecture and release cycle while building every layer of the platform.',
+      'MergPivot is a change-correlation tool for Vercel teams. It traces each production error back to the deploy, commit, pull request and issue that most likely caused it, so teams fix things faster.',
     highlights: [
-      'Built frontend, APIs, auth and database modules for user workflows, admin operations and reporting',
-      'Integrated an AI assistant and automation features for support and operational visibility',
-      'Shipped OAuth sign-in, profile management and validated upload handling',
+      'Built a correlation engine that links errors to deploys, PRs and issues, with a confidence score for each link',
+      'Built syncing from GitHub, GitLab, Vercel and Netlify using webhooks plus a daily catch-up sync',
+      'Rebuilt the product three times, from an AI-assisted ticketing system to today's correlation tool',
     ],
-    tech: ['TypeScript', 'Supabase', 'Clerk', 'Tailwind v4'],
+    tech: ['Next.Js', 'Supabase', 'Core.Js', 'Tailwind v4'],
   },
   {
     period: 'Jan — Apr 2026',
