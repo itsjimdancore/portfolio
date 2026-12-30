@@ -40,7 +40,7 @@ const projects = [
     tech: ['Next.js 15', 'TypeScript', 'Supabase', 'PostgreSQL', 'Better Auth', 'Tailwind v4', 'next-intl'],
     github: 'https://github.com/JAM3S11/solease.git',
     live: 'https://mergpivot.vercel.app',
-    image: 'https://res.cloudinary.com/dnk3cb2eo/image/upload/v1793125318/Screenshot_2026-10-27_211851_owznto.png',
+    image: 'https://res.cloudinary.com/dnk3cb2eo/image/upload/v1798648155/Screenshot_2026-12-30_192229_dkcgjd.png',
     status: 'Building',
     category: 'fullstack',
     hasTests: true,
